@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Aurora ANC Headphones | Ampera Electronics</title>
+    <meta name="description" content="Full details, specification and reviews for the Aurora ANC Headphones and every other product in the Ampera catalogue.">
+    <meta name="theme-color" content="#0e1420">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("ampera-theme");
+          if (!saved) {
+            saved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          document.documentElement.setAttribute("data-theme", saved);
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 2 5 13.6h5.4L9.4 22 19 10.2h-5.6L13.4 2Z"/></svg></span>
+          <span class="brand-name">Ampera<span>.</span></span>
+        </a>
+
+        <nav class="nav" id="primary-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="product.html?id=aurora-anc" aria-current="page">Featured</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button class="theme-toggle icon-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5 8.6 8.6 0 1 0 20.5 14.3Z"/></svg>
+          </button>
+          <a class="icon-btn" href="cart.html" aria-label="Cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.5" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.6 3.2h2.1l2.4 11.1a2 2 0 0 0 1.95 1.55h8.6a2 2 0 0 0 1.95-1.5L21.4 7.3H6.1"/></svg>
+            <span class="cart-count" data-empty="true">0</span>
+          </a>
+          <button class="nav-toggle icon-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <section class="section section--tight">
+        <div class="container">
+          <ol class="breadcrumb">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li id="crumb-category"><a href="products.html">Products</a></li>
+            <li aria-current="page" id="crumb-name">Product</li>
+          </ol>
+
+          <div id="product-detail">
+            <div class="detail-grid">
+              <div class="detail-media">
+                <img id="pd-image" src="images/headphones.webp" alt="Product photograph" width="800" height="800">
+                <span class="badge badge--best-seller" id="pd-badge" hidden></span>
+              </div>
+
+              <div class="detail-info">
+                <p class="eyebrow" id="pd-category">Audio</p>
+                <h1 id="pd-title">Product name</h1>
+                <p class="rating">
+                  <span class="stars" id="pd-rating" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+                  <span id="pd-rating-value">4.8</span>
+                  <span class="muted" id="pd-reviews">(0 reviews)</span>
+                </p>
+                <p class="lead" id="pd-short">Short description.</p>
+
+                <div class="detail-price">
+                  <p class="price" id="pd-price">EGP 0</p>
+                  <s id="pd-old" hidden>EGP 0</s>
+                  <span class="save" id="pd-save" hidden></span>
+                </div>
+
+                <p class="stock" id="pd-stock">In stock</p>
+
+                <ul class="detail-notes" id="pd-features"></ul>
+
+                <div class="buy-row">
+                  <div class="qty" role="group" aria-label="Quantity">
+                    <button type="button" data-qty-step="-1" aria-label="Decrease quantity">&minus;</button>
+                    <input id="qty" type="text" inputmode="numeric" value="1" aria-label="Quantity">
+                    <button type="button" data-qty-step="1" aria-label="Increase quantity">+</button>
+                  </div>
+                  <button class="btn" type="button" id="add-to-cart">Add to cart</button>
+                  <button class="btn btn--ghost" type="button" id="buy-now">Buy now</button>
+                </div>
+
+                <ul class="detail-notes">
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5h10v9h-10z"/><path d="M12.5 9.5h4l3 3v3h-7z"/><circle cx="6" cy="17.5" r="1.6"/><circle cx="16.5" cy="17.5" r="1.6"/></svg>Free delivery in Alexandria on orders over EGP 5,000, otherwise EGP 150.</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-13.8-5L3.5 8.5"/><path d="M3.5 4.5v4h4"/><path d="M4 13a8 8 0 0 0 13.8 5l2.7-2.5"/><path d="M20.5 19.5v-4h-4"/></svg>14 days to return it, opened or not, in the original box.</li>
+                  <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.2 2.9 7.6 7 9.5 4.1-1.9 7-5.3 7-9.5V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>12-month warranty handled in the shop, not by a call centre.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="tabs">
+              <div class="tab-list" role="tablist" aria-label="Product information">
+                <button class="tab-btn" type="button" role="tab" id="tab-btn-description" aria-controls="tab-description" aria-selected="true" tabindex="0">Description</button>
+                <button class="tab-btn" type="button" role="tab" id="tab-btn-specs" aria-controls="tab-specs" aria-selected="false" tabindex="-1">Specifications</button>
+                <button class="tab-btn" type="button" role="tab" id="tab-btn-reviews" aria-controls="tab-reviews" aria-selected="false" tabindex="-1">Reviews</button>
+                <button class="tab-btn" type="button" role="tab" id="tab-btn-shipping" aria-controls="tab-shipping" aria-selected="false" tabindex="-1">Delivery and returns</button>
+              </div>
+
+              <div class="tab-panel" id="tab-description" role="tabpanel" aria-labelledby="tab-btn-description">
+                <h3>About this product</h3>
+                <div id="pd-description"></div>
+              </div>
+
+              <div class="tab-panel" id="tab-specs" role="tabpanel" aria-labelledby="tab-btn-specs" hidden>
+                <h3>Full specification</h3>
+                <table class="spec-table">
+                  <caption class="visually-hidden">Technical specification</caption>
+                  <tbody id="pd-specs"></tbody>
+                </table>
+              </div>
+
+              <div class="tab-panel" id="tab-reviews" role="tabpanel" aria-labelledby="tab-btn-reviews" hidden>
+                <h3>What buyers said</h3>
+                <div id="pd-review-list"></div>
+              </div>
+
+              <div class="tab-panel" id="tab-shipping" role="tabpanel" aria-labelledby="tab-btn-shipping" hidden>
+                <h3>Delivery and returns</h3>
+                <p>Orders placed before 4:00 PM are dispatched the same day. Inside Alexandria delivery takes one working day, and the rest of Egypt takes two to four. Delivery is free above EGP 5,000 and EGP 150 below that.</p>
+                <p>You have 14 days to return anything, opened or not, as long as the box and the accessories come back with it. Bring it to the shop on El-Horreya Road or send it back and we refund the delivery too if the fault is ours.</p>
+                <p>Every product carries a 12-month warranty. Repairs are done in our own workshop, and most take three to five days.</p>
+              </div>
+            </div>
+          </div>
+
+          <div id="product-missing" hidden>
+            <div class="empty-state">
+              <h2>We could not find that product</h2>
+              <p>The link may be old, or the product may have sold out and been removed from the catalogue.</p>
+              <a class="btn" href="products.html">Browse all products</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">You may also like</p>
+              <h2>Others in the same range</h2>
+            </div>
+            <a class="link-arrow" href="products.html">See all products</a>
+          </div>
+          <div class="product-grid" id="related-grid"></div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="brand" href="index.html">
+              <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 2 5 13.6h5.4L9.4 22 19 10.2h-5.6L13.4 2Z"/></svg></span>
+              <span class="brand-name">Ampera<span>.</span></span>
+            </a>
+            <p>A small electronics shop in Alexandria. Twelve products, chosen one by one, explained in plain language.</p>
+            <p><a href="contact.html">hello@ampera-electronics.com</a><br>+20 3 487 2210</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Shop</h3>
+            <ul>
+              <li><a href="products.html">All products</a></li>
+              <li><a href="products.html?category=audio">Audio</a></li>
+              <li><a href="products.html?category=computers">Computers</a></li>
+              <li><a href="products.html?category=mobile">Mobile</a></li>
+              <li><a href="products.html?category=accessories">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="about.html#faq">Questions</a></li>
+              <li><a href="product.html?id=aurora-anc">Featured product</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="cart.html">Your cart</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Visit</h3>
+            <ul>
+              <li>14 El-Horreya Road<br>Raml Station, Alexandria</li>
+              <li>Saturday to Thursday<br>10:00 - 21:00</li>
+              <li>Friday: closed</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="year">2026</span> Ampera Electronics. A student project for the Web Workshop course.</p>
+          <p>Built with HTML, CSS and JavaScript.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/product.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ampera Electronics | A small electronics shop in Alexandria</title>
+    <meta name="description" content="Ampera is an independent electronics shop in Alexandria with twelve carefully chosen products across audio, computers, mobile and accessories.">
+    <meta name="theme-color" content="#0e1420">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("ampera-theme");
+          if (!saved) {
+            saved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          document.documentElement.setAttribute("data-theme", saved);
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 2 5 13.6h5.4L9.4 22 19 10.2h-5.6L13.4 2Z"/></svg></span>
+          <span class="brand-name">Ampera<span>.</span></span>
+        </a>
+
+        <nav class="nav" id="primary-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="product.html?id=aurora-anc">Featured</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button class="theme-toggle icon-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5 8.6 8.6 0 1 0 20.5 14.3Z"/></svg>
+          </button>
+          <a class="icon-btn" href="cart.html" aria-label="Cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.5" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.6 3.2h2.1l2.4 11.1a2 2 0 0 0 1.95 1.55h8.6a2 2 0 0 0 1.95-1.5L21.4 7.3H6.1"/></svg>
+            <span class="cart-count" data-empty="true">0</span>
+          </a>
+          <button class="nav-toggle icon-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow">Alexandria &middot; independent electronics</p>
+            <h1>Electronics chosen for how you <em>actually</em> use them.</h1>
+            <p class="lead">Ampera is a small shop with a short catalogue. Twelve products, each one tested by us, each one explained in plain language so you can decide without reading a spec sheet for an hour.</p>
+            <div class="hero-actions">
+              <a class="btn" href="products.html">Shop all products</a>
+              <a class="btn btn--ghost" href="about.html">How we choose</a>
+            </div>
+            <ul class="hero-stats">
+              <li><strong>12</strong>products in stock</li>
+              <li><strong>4</strong>categories</li>
+              <li><strong>4.6</strong>average rating</li>
+              <li><strong>24h</strong>dispatch</li>
+            </ul>
+          </div>
+          <div class="hero-media">
+            <img src="images/hero.webp" alt="Laptop, headphones, earbuds, phone and smartwatch from the Ampera range" width="1600" height="900">
+          </div>
+        </div>
+      </section>
+
+      <section class="trust-strip">
+        <div class="container">
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2.5 6.5h10v9h-10z"/><path d="M12.5 9.5h4l3 3v3h-7z"/><circle cx="6" cy="17.5" r="1.6"/><circle cx="16.5" cy="17.5" r="1.6"/></svg>Free delivery over EGP 5,000</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-13.8-5L3.5 8.5"/><path d="M3.5 4.5v4h4"/><path d="M4 13a8 8 0 0 0 13.8 5l2.7-2.5"/><path d="M20.5 19.5v-4h-4"/></svg>14 days to return anything</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.2 2.9 7.6 7 9.5 4.1-1.9 7-5.3 7-9.5V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg>12-month warranty on every item</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H8l-4 3v-5.2A8 8 0 1 1 21 12Z"/></svg>Answers from a person, not a bot</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Categories</p>
+              <h2>Shop by what you need</h2>
+              <p>Four categories, kept deliberately small. If something is not here, we probably tested it and did not like it.</p>
+            </div>
+            <a class="link-arrow" href="products.html">See everything</a>
+          </div>
+
+          <div class="category-grid">
+            <a class="category-tile" href="products.html?category=audio">
+              <img src="images/headphones.webp" alt="Over-ear headphones from the audio range" width="800" height="800" loading="lazy">
+              <div class="category-tile-body">
+                <h3>Audio</h3>
+                <span>Headphones, earbuds and speakers</span>
+              </div>
+            </a>
+            <a class="category-tile" href="products.html?category=computers">
+              <img src="images/laptop.webp" alt="Laptop from the computers range" width="800" height="800" loading="lazy">
+              <div class="category-tile-body">
+                <h3>Computers</h3>
+                <span>Laptops, tablets, monitors and keyboards</span>
+              </div>
+            </a>
+            <a class="category-tile" href="products.html?category=mobile">
+              <img src="images/phone.webp" alt="Smartphone from the mobile range" width="800" height="800" loading="lazy">
+              <div class="category-tile-body">
+                <h3>Mobile</h3>
+                <span>Phones, watches and power banks</span>
+              </div>
+            </a>
+            <a class="category-tile" href="products.html?category=accessories">
+              <img src="images/camera.webp" alt="Action camera from the accessories range" width="800" height="800" loading="lazy">
+              <div class="category-tile-body">
+                <h3>Accessories</h3>
+                <span>The small things that finish the setup</span>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Best sellers</p>
+              <h2>What people bought this month</h2>
+              <p>Four products that keep leaving the shelf. Prices include VAT, delivery is free over EGP 5,000.</p>
+            </div>
+            <a class="link-arrow" href="products.html">All 12 products</a>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <a class="product-media" href="product.html?id=aurora-anc">
+                <img src="images/headphones.webp" alt="Aurora over-ear noise cancelling headphones in matte black" width="800" height="800" loading="lazy">
+                <span class="badge badge--best-seller">Best seller</span>
+              </a>
+              <div class="product-body">
+                <p class="product-cat">Audio</p>
+                <h3 class="product-title"><a href="product.html?id=aurora-anc">Aurora ANC Headphones</a></h3>
+                <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span>4.8</span><span class="muted">(126)</span></p>
+                <div class="product-foot">
+                  <p class="price">EGP 5,450<s>EGP 6,200</s></p>
+                  <button class="btn btn--sm" type="button" data-add-to-cart="aurora-anc">Add to cart</button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <a class="product-media" href="product.html?id=nimbus-68">
+                <img src="images/keyboard.webp" alt="Nimbus 68 mechanical keyboard with dark grey keycaps" width="800" height="800" loading="lazy">
+                <span class="badge badge--best-seller">Best seller</span>
+              </a>
+              <div class="product-body">
+                <p class="product-cat">Computers</p>
+                <h3 class="product-title"><a href="product.html?id=nimbus-68">Nimbus 68 Keyboard</a></h3>
+                <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span>4.7</span><span class="muted">(158)</span></p>
+                <div class="product-foot">
+                  <p class="price">EGP 3,750</p>
+                  <button class="btn btn--sm" type="button" data-add-to-cart="nimbus-68">Add to cart</button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <a class="product-media" href="product.html?id=orbit-12">
+                <img src="images/phone.webp" alt="Orbit 12 smartphone with a blue wallpaper" width="800" height="800" loading="lazy">
+                <span class="badge badge--sale">Sale</span>
+              </a>
+              <div class="product-body">
+                <p class="product-cat">Mobile</p>
+                <h3 class="product-title"><a href="product.html?id=orbit-12">Orbit 12 Phone</a></h3>
+                <p class="rating"><span class="stars" aria-hidden="true">★★★★☆</span><span>4.4</span><span class="muted">(312)</span></p>
+                <div class="product-foot">
+                  <p class="price">EGP 21,500<s>EGP 23,400</s></p>
+                  <button class="btn btn--sm" type="button" data-add-to-cart="orbit-12">Add to cart</button>
+                </div>
+              </div>
+            </article>
+            <article class="product-card">
+              <a class="product-media" href="product.html?id=vega-14">
+                <img src="images/laptop.webp" alt="Vega 14 ultrabook laptop open on a desk" width="800" height="800" loading="lazy">
+                <span class="badge badge--sale">Sale</span>
+              </a>
+              <div class="product-body">
+                <p class="product-cat">Computers</p>
+                <h3 class="product-title"><a href="product.html?id=vega-14">Vega 14 Ultrabook</a></h3>
+                <p class="rating"><span class="stars" aria-hidden="true">★★★★★</span><span>4.7</span><span class="muted">(61)</span></p>
+                <div class="product-foot">
+                  <p class="price">EGP 34,900<s>EGP 38,500</s></p>
+                  <button class="btn btn--sm" type="button" data-add-to-cart="vega-14">Add to cart</button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="cta-band">
+            <div>
+              <p class="eyebrow" style="color:#9db6ff">This week</p>
+              <h2>Aurora ANC Headphones, 12% off</h2>
+              <p>Our most returned-free product. 40 hours of battery, adaptive noise cancelling, and cups that do not clamp your ears after two hours.</p>
+            </div>
+            <a class="btn" href="product.html?id=aurora-anc">See the offer</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Why Ampera</p>
+              <h2>Three things we do differently</h2>
+            </div>
+          </div>
+          <div class="value-grid">
+            <article class="value-card">
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3.2M12 17.8V21M3 12h3.2M17.8 12H21M5.6 5.6l2.3 2.3M16.1 16.1l2.3 2.3M18.4 5.6l-2.3 2.3M7.9 16.1l-2.3 2.3"/></svg></span>
+              <h3>We only stock what we use</h3>
+              <p>Every product on this site has been on our own desks for at least a month. If we would not buy it, we do not sell it.</p>
+            </article>
+            <article class="value-card">
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5V5.5Z"/><path d="M8 7h8M8 11h5"/></svg></span>
+              <h3>Specs in plain language</h3>
+              <p>Battery life means how long it lasts in real use, not the number in a lab. We say who a product suits, and who it does not.</p>
+            </article>
+            <article class="value-card">
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 1 0 5 5L21 21H3l9-13.5"/><path d="M14.5 6.5 18 3"/></svg></span>
+              <h3>Repair before replacement</h3>
+              <p>We keep cables, batteries and switches in the back. Many things people throw away can be fixed for the price of a coffee.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="cta-band">
+            <div>
+              <h2>Not sure which one to pick?</h2>
+              <p>Tell us what you do all day and what your budget is. We will answer with one recommendation and the reason for it.</p>
+            </div>
+            <a class="btn" href="contact.html">Ask us</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="brand" href="index.html">
+              <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 2 5 13.6h5.4L9.4 22 19 10.2h-5.6L13.4 2Z"/></svg></span>
+              <span class="brand-name">Ampera<span>.</span></span>
+            </a>
+            <p>A small electronics shop in Alexandria. Twelve products, chosen one by one, explained in plain language.</p>
+            <p><a href="contact.html">hello@ampera-electronics.com</a><br>+20 3 487 2210</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Shop</h3>
+            <ul>
+              <li><a href="products.html">All products</a></li>
+              <li><a href="products.html?category=audio">Audio</a></li>
+              <li><a href="products.html?category=computers">Computers</a></li>
+              <li><a href="products.html?category=mobile">Mobile</a></li>
+              <li><a href="products.html?category=accessories">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="about.html#faq">Questions</a></li>
+              <li><a href="product.html?id=aurora-anc">Featured product</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="cart.html">Your cart</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Visit</h3>
+            <ul>
+              <li>14 El-Horreya Road<br>Raml Station, Alexandria</li>
+              <li>Saturday to Thursday<br>10:00 - 21:00</li>
+              <li>Friday: closed</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="year">2026</span> Ampera Electronics. A student project for the Web Workshop course.</p>
+          <p>Built with HTML, CSS and JavaScript.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

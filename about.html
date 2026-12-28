@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>About the shop | Ampera Electronics</title>
+    <meta name="description" content="Ampera is a repair bench turned electronics shop in Alexandria: twelve products, plain-language advice and a workshop that fixes before it replaces.">
+    <meta name="theme-color" content="#0e1420">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("ampera-theme");
+          if (!saved) {
+            saved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          document.documentElement.setAttribute("data-theme", saved);
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 2 5 13.6h5.4L9.4 22 19 10.2h-5.6L13.4 2Z"/></svg></span>
+          <span class="brand-name">Ampera<span>.</span></span>
+        </a>
+
+        <nav class="nav" id="primary-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="product.html?id=aurora-anc">Featured</a></li>
+            <li><a href="about.html" aria-current="page">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button class="theme-toggle icon-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5 8.6 8.6 0 1 0 20.5 14.3Z"/></svg>
+          </button>
+          <a class="icon-btn" href="cart.html" aria-label="Cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.5" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.6 3.2h2.1l2.4 11.1a2 2 0 0 0 1.95 1.55h8.6a2 2 0 0 0 1.95-1.5L21.4 7.3H6.1"/></svg>
+            <span class="cart-count" data-empty="true">0</span>
+          </a>
+          <button class="nav-toggle icon-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <section class="section">
+        <div class="container">
+          <p class="eyebrow">About Ampera</p>
+          <h1>A small shop that would rather explain than sell.</h1>
+          <p class="lead">Ampera started in 2019 as a repair bench with a glass cabinet in front of it. Seven years later the cabinet is a website, but the rule has not changed: we only stock what we would use ourselves.</p>
+        </div>
+      </section>
+
+      <section class="section section--tight" style="padding-top:0">
+        <div class="container about-grid">
+          <div class="about-media">
+            <img src="images/hero.webp" alt="The Ampera product range: laptop, headphones, earbuds, phone and smartwatch" width="1600" height="900">
+          </div>
+          <div>
+            <h2>How we choose what to sell</h2>
+            <p>Every product on this site spent at least a month on our desks before it went on sale. We use the battery until it dies, we carry the laptop to work, we wear the headphones on a crowded tram. If something annoys us in that month, it does not get listed.</p>
+            <p>That is why the catalogue is twelve products and not twelve hundred. A short list is easier to choose from, and it means we can answer a question about any item without looking it up.</p>
+            <p>The other half of the shop is the workshop. We keep batteries, cables, switches and screens in the back, and a lot of what people throw away can be fixed for the price of a coffee.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="stats-band">
+            <div><strong>2019</strong><span>Year we opened the bench</span></div>
+            <div><strong>3,400</strong><span>Orders delivered</span></div>
+            <div><strong>4.6</strong><span>Average product rating</span></div>
+            <div><strong>12</strong><span>Products in the catalogue</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">What we believe</p>
+              <h2>Four rules we do not break</h2>
+            </div>
+          </div>
+          <div class="value-grid">
+            <article class="value-card">
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3.2M12 17.8V21M3 12h3.2M17.8 12H21M5.6 5.6l2.3 2.3M16.1 16.1l2.3 2.3M18.4 5.6l-2.3 2.3M7.9 16.1l-2.3 2.3"/></svg></span>
+              <h3>Only what we use</h3>
+              <p>No product goes on the site until it has been in daily use by someone who works here.</p>
+            </article>
+            <article class="value-card">
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5V5.5Z"/><path d="M8 7h8M8 11h5"/></svg></span>
+              <h3>Plain-language specs</h3>
+              <p>Battery life is measured in real use. We also tell you who a product is not for.</p>
+            </article>
+            <article class="value-card">
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 6.5a4 4 0 1 0 5 5L21 21H3l9-13.5"/><path d="M14.5 6.5 18 3"/></svg></span>
+              <h3>Repair before replacement</h3>
+              <p>Free diagnostics, honest advice, and no pressure to buy something new when a part will do.</p>
+            </article>
+            <article class="value-card">
+              <span class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 5 6v5.5c0 4.2 2.9 7.6 7 9.5 4.1-1.9 7-5.3 7-9.5V6l-7-3Z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg></span>
+              <h3>One price, no games</h3>
+              <p>The price you see includes VAT. There is no delivery surprise at checkout and no members-only price.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container about-grid">
+          <div>
+            <p class="eyebrow">Our story</p>
+            <h2>From a repair bench to twelve products</h2>
+            <ol class="timeline">
+              <li>
+                <time datetime="2019">2019</time>
+                <h3>The bench opens</h3>
+                <p>A repair counter on El-Horreya Road, fixing phones and laptops for the neighbours.</p>
+              </li>
+              <li>
+                <time datetime="2021">2021</time>
+                <h3>The first cabinet</h3>
+                <p>We start selling the accessories we already recommended every day: cables, mice, keyboards.</p>
+              </li>
+              <li>
+                <time datetime="2023">2023</time>
+                <h3>Our own workshop</h3>
+                <p>A back room with proper tools, so repairs stop being sent to Cairo and back.</p>
+              </li>
+              <li>
+                <time datetime="2026">2026</time>
+                <h3>The catalogue settles</h3>
+                <p>Twelve products across four categories, and this website to explain each one.</p>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <p class="eyebrow">Questions</p>
+            <h2>Things people ask before ordering</h2>
+            <div class="accordion" id="faq">
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" id="faq-trigger-1" aria-expanded="false" aria-controls="faq-1">
+                  <span>Do you have a shop I can walk into?</span>
+                  <span class="plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" id="faq-1" role="region" aria-labelledby="faq-trigger-1">
+                <div><p>Yes. We are on the first floor at 14 El-Horreya Road in Raml Station, Alexandria, above the pharmacy. Open Saturday to Thursday, 10:00 to 21:00, closed on Friday. Come in and try the headphones before you buy them.</p></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" id="faq-trigger-2" aria-expanded="false" aria-controls="faq-2">
+                  <span>How long does delivery take?</span>
+                  <span class="plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" id="faq-2" role="region" aria-labelledby="faq-trigger-2">
+                <div><p>Orders before 4:00 PM leave the same day. Inside Alexandria that means the next working day. The rest of Egypt takes two to four working days with the courier, and you get a tracking number by message.</p></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" id="faq-trigger-3" aria-expanded="false" aria-controls="faq-3">
+                  <span>Can I return something I have already opened?</span>
+                  <span class="plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" id="faq-3" role="region" aria-labelledby="faq-trigger-3">
+                <div><p>You have 14 days, opened or not. Bring the box, the cable and anything else that came with it. If the product is faulty we also refund the delivery cost, and we test it in front of you so there is no argument later.</p></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" id="faq-trigger-4" aria-expanded="false" aria-controls="faq-4">
+                  <span>Do you repair devices you did not sell?</span>
+                  <span class="plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" id="faq-4" role="region" aria-labelledby="faq-trigger-4">
+                <div><p>We do. Diagnostics are free and take a day. We repair phones, laptops and audio equipment, and we will tell you honestly when a repair is not worth the money.</p></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" id="faq-trigger-5" aria-expanded="false" aria-controls="faq-5">
+                  <span>Is there a student discount?</span>
+                  <span class="plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" id="faq-5" role="region" aria-labelledby="faq-trigger-5">
+                <div><p>Five percent off anything over EGP 2,000 with a valid student ID. It does not stack with sale prices, but it does apply to accessories.</p></div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h3>
+                <button class="accordion-trigger" type="button" id="faq-trigger-6" aria-expanded="false" aria-controls="faq-6">
+                  <span>Who handles the warranty?</span>
+                  <span class="plus" aria-hidden="true"></span>
+                </button>
+              </h3>
+              <div class="accordion-panel" id="faq-6" role="region" aria-labelledby="faq-trigger-6">
+                <div><p>We do, in the shop. Bring the product and the receipt, and we either repair it in our workshop or replace it. You do not have to post anything to a manufacturer.</p></div>
+              </div>
+            </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="container">
+          <div class="cta-band">
+            <div>
+              <h2>Still deciding?</h2>
+              <p>Write to us with what you do all day and your budget. One reply, one recommendation, and the reason for it.</p>
+            </div>
+            <a class="btn" href="contact.html">Contact the shop</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="brand" href="index.html">
+              <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 2 5 13.6h5.4L9.4 22 19 10.2h-5.6L13.4 2Z"/></svg></span>
+              <span class="brand-name">Ampera<span>.</span></span>
+            </a>
+            <p>A small electronics shop in Alexandria. Twelve products, chosen one by one, explained in plain language.</p>
+            <p><a href="contact.html">hello@ampera-electronics.com</a><br>+20 3 487 2210</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Shop</h3>
+            <ul>
+              <li><a href="products.html">All products</a></li>
+              <li><a href="products.html?category=audio">Audio</a></li>
+              <li><a href="products.html?category=computers">Computers</a></li>
+              <li><a href="products.html?category=mobile">Mobile</a></li>
+              <li><a href="products.html?category=accessories">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="about.html#faq">Questions</a></li>
+              <li><a href="product.html?id=aurora-anc">Featured product</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="cart.html">Your cart</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Visit</h3>
+            <ul>
+              <li>14 El-Horreya Road<br>Raml Station, Alexandria</li>
+              <li>Saturday to Thursday<br>10:00 - 21:00</li>
+              <li>Friday: closed</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="year">2026</span> Ampera Electronics. A student project for the Web Workshop course.</p>
+          <p>Built with HTML, CSS and JavaScript.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Your cart | Ampera Electronics</title>
+    <meta name="description" content="Review the items in your Ampera cart, change quantities, and continue to the delivery details. Prices include VAT and delivery is free over EGP 5,000.">
+    <meta name="theme-color" content="#0e1420">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("ampera-theme");
+          if (!saved) {
+            saved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          document.documentElement.setAttribute("data-theme", saved);
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 2 5 13.6h5.4L9.4 22 19 10.2h-5.6L13.4 2Z"/></svg></span>
+          <span class="brand-name">Ampera<span>.</span></span>
+        </a>
+
+        <nav class="nav" id="primary-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Shop</a></li>
+            <li><a href="product.html?id=aurora-anc">Featured</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button class="theme-toggle icon-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5 8.6 8.6 0 1 0 20.5 14.3Z"/></svg>
+          </button>
+          <a class="icon-btn" href="cart.html" aria-label="Cart" aria-current="page">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.5" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.6 3.2h2.1l2.4 11.1a2 2 0 0 0 1.95 1.55h8.6a2 2 0 0 0 1.95-1.5L21.4 7.3H6.1"/></svg>
+            <span class="cart-count" data-empty="true">0</span>
+          </a>
+          <button class="nav-toggle icon-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <section class="section section--tight">
+        <div class="container">
+          <p class="eyebrow">Cart</p>
+          <h1>Your cart</h1>
+          <p class="lead">Everything you added, saved in this browser. Change a quantity, remove something, or carry on to the delivery details.</p>
+        </div>
+      </section>
+
+      <section class="section" style="padding-top:0">
+        <div class="container">
+          <div id="cart-empty">
+            <div class="empty-state">
+              <h2>Your cart is empty</h2>
+              <p>Nothing here yet. The catalogue is twelve products across audio, computers, mobile and accessories.</p>
+              <a class="btn" href="products.html">Browse the products</a>
+            </div>
+          </div>
+
+          <div id="cart-content" hidden>
+            <div class="cart-layout">
+              <div>
+                <ul class="cart-list" id="cart-list"></ul>
+                <p style="margin-top:1rem"><button class="remove-btn" type="button" data-clear-cart>Clear the whole cart</button></p>
+              </div>
+
+              <aside class="summary" aria-label="Order summary">
+                <h2>Order summary</h2>
+                <div class="summary-row"><span>In your cart</span><strong id="sum-items">0 items</strong></div>
+                <div class="summary-row"><span>Subtotal</span><strong id="sum-subtotal">EGP 0</strong></div>
+                <div class="summary-row"><span>Delivery</span><strong id="sum-shipping">Free</strong></div>
+                <div class="summary-total"><span>Total</span><span id="sum-total">EGP 0</span></div>
+                <p class="summary-note">Prices include VAT. Delivery is free above EGP 5,000, otherwise EGP 150.</p>
+                <button class="btn btn--block" type="button" data-start-checkout>Continue to delivery</button>
+              </aside>
+            </div>
+
+            <div id="checkout-wrap" hidden>
+              <div class="section-head" style="margin-top:2.5rem">
+                <div>
+                  <p class="eyebrow">Delivery</p>
+                  <h2>Where should it go?</h2>
+                  <p>We only need enough to find you. The courier calls before arriving.</p>
+                </div>
+              </div>
+
+              <form class="form-card" id="checkout-form" novalidate>
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="ship-name">Full name <span class="req" aria-hidden="true">*</span></label>
+                    <input id="ship-name" name="fullName" type="text" autocomplete="name" required data-label="full name" aria-describedby="ship-name-error" placeholder="Nour Hassan">
+                    <p class="error-msg" id="ship-name-error"></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="ship-email">Email address <span class="req" aria-hidden="true">*</span></label>
+                    <input id="ship-email" name="email" type="email" autocomplete="email" required data-label="email address" aria-describedby="ship-email-error" placeholder="name@example.com">
+                    <p class="error-msg" id="ship-email-error"></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="ship-phone">Phone number <span class="req" aria-hidden="true">*</span></label>
+                    <input id="ship-phone" name="phone" type="tel" autocomplete="tel" required data-label="phone number" aria-describedby="ship-phone-error" placeholder="+20 100 000 0000">
+                    <p class="error-msg" id="ship-phone-error"></p>
+                  </div>
+
+                  <div class="field">
+                    <label for="ship-city">City <span class="req" aria-hidden="true">*</span></label>
+                    <input id="ship-city" name="city" type="text" autocomplete="address-level2" required data-label="city" aria-describedby="ship-city-error" placeholder="Alexandria">
+                    <p class="error-msg" id="ship-city-error"></p>
+                  </div>
+
+                  <div class="field field--full">
+                    <label for="ship-address">Street address <span class="req" aria-hidden="true">*</span></label>
+                    <input id="ship-address" name="address" type="text" autocomplete="street-address" required data-min="10" data-label="address" data-error="Please give the street, the building and the flat so the courier can find you." aria-describedby="ship-address-error" placeholder="14 El-Horreya Road, building 3, flat 7">
+                    <p class="error-msg" id="ship-address-error"></p>
+                  </div>
+
+                  <div class="field field--full">
+                    <label for="ship-notes">Delivery notes</label>
+                    <textarea id="ship-notes" name="notes" rows="3" placeholder="Landmark, best time to call, anything else."></textarea>
+                    <span class="hint">Optional.</span>
+                    <p class="error-msg" id="ship-notes-error"></p>
+                  </div>
+                </div>
+
+                <button class="btn" type="submit">Place order</button>
+                <p class="muted" style="margin:1rem 0 0;font-size:.85rem">This is a coursework project, so no payment is taken and no card details are asked for. Placing an order only shows how the flow would work.</p>
+              </form>
+            </div>
+          </div>
+
+          <div class="form-card" id="order-success" hidden style="margin-top:2rem;max-width:640px">
+            <p class="eyebrow">Order placed</p>
+            <h2>Thank you, your order is in</h2>
+            <p>Your order number is <strong id="order-number">AMP-000000</strong>. We will email you when it leaves the shop.</p>
+            <p id="order-summary"></p>
+            <p class="muted" style="font-size:.88rem">This is a coursework demo, so nothing was charged.</p>
+            <a class="btn" href="products.html">Continue shopping</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="brand" href="index.html">
+              <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 2 5 13.6h5.4L9.4 22 19 10.2h-5.6L13.4 2Z"/></svg></span>
+              <span class="brand-name">Ampera<span>.</span></span>
+            </a>
+            <p>A small electronics shop in Alexandria. Twelve products, chosen one by one, explained in plain language.</p>
+            <p><a href="contact.html">hello@ampera-electronics.com</a><br>+20 3 487 2210</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Shop</h3>
+            <ul>
+              <li><a href="products.html">All products</a></li>
+              <li><a href="products.html?category=audio">Audio</a></li>
+              <li><a href="products.html?category=computers">Computers</a></li>
+              <li><a href="products.html?category=mobile">Mobile</a></li>
+              <li><a href="products.html?category=accessories">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="about.html#faq">Questions</a></li>
+              <li><a href="product.html?id=aurora-anc">Featured product</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="cart.html">Your cart</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Visit</h3>
+            <ul>
+              <li>14 El-Horreya Road<br>Raml Station, Alexandria</li>
+              <li>Saturday to Thursday<br>10:00 - 21:00</li>
+              <li>Friday: closed</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="year">2026</span> Ampera Electronics. A student project for the Web Workshop course.</p>
+          <p>Built with HTML, CSS and JavaScript.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/validation.js" defer></script>
+    <script src="js/cart.js" defer></script>
+  </body>
+</html>

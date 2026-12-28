@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>All products | Ampera Electronics</title>
+    <meta name="description" content="Browse all twelve Ampera products: headphones, earbuds, speakers, laptops, tablets, monitors, keyboards, phones, watches, power banks and cameras.">
+    <meta name="theme-color" content="#0e1420">
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="css/style.css">
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem("ampera-theme");
+          if (!saved) {
+            saved = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          }
+          document.documentElement.setAttribute("data-theme", saved);
+        } catch (error) {
+          document.documentElement.setAttribute("data-theme", "light");
+        }
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 2 5 13.6h5.4L9.4 22 19 10.2h-5.6L13.4 2Z"/></svg></span>
+          <span class="brand-name">Ampera<span>.</span></span>
+        </a>
+
+        <nav class="nav" id="primary-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html" aria-current="page">Shop</a></li>
+            <li><a href="product.html?id=aurora-anc">Featured</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <button class="theme-toggle icon-btn" type="button" aria-label="Switch to dark mode" aria-pressed="false">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.6v2.2M12 19.2v2.2M2.6 12h2.2M19.2 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/></svg>
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.3A8.6 8.6 0 0 1 9.7 3.5 8.6 8.6 0 1 0 20.5 14.3Z"/></svg>
+          </button>
+          <a class="icon-btn" href="cart.html" aria-label="Cart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9.5" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/><path d="M2.6 3.2h2.1l2.4 11.1a2 2 0 0 0 1.95 1.55h8.6a2 2 0 0 0 1.95-1.5L21.4 7.3H6.1"/></svg>
+            <span class="cart-count" data-empty="true">0</span>
+          </a>
+          <button class="nav-toggle icon-btn" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M3.5 7h17M3.5 12h17M3.5 17h17"/></svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main">
+
+      <section class="section section--tight">
+        <div class="container">
+          <p class="eyebrow">Shop</p>
+          <h1>All products</h1>
+          <p class="lead">Twelve products, four categories, one price each. Search by name, narrow it down by category or budget, and open anything to read the full specification.</p>
+        </div>
+      </section>
+
+      <section class="section section--tight" style="padding-top:0">
+        <div class="container shop-layout">
+          <aside class="filters" aria-label="Product filters">
+            <div class="filter-group">
+              <h2>Search</h2>
+              <div class="search-box">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.4"/><path d="m16 16 4.2 4.2"/></svg>
+                <label class="visually-hidden" for="search">Search products</label>
+                <input id="search" type="search" name="search" placeholder="Headphones, laptop, watch..." autocomplete="off">
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h2>Category</h2>
+              <div class="filter-list">
+                <label class="filter-option"><input type="checkbox" name="category" value="audio"><span>Audio</span><span class="count" data-count-for="audio">(0)</span></label>
+                <label class="filter-option"><input type="checkbox" name="category" value="computers"><span>Computers</span><span class="count" data-count-for="computers">(0)</span></label>
+                <label class="filter-option"><input type="checkbox" name="category" value="mobile"><span>Mobile</span><span class="count" data-count-for="mobile">(0)</span></label>
+                <label class="filter-option"><input type="checkbox" name="category" value="accessories"><span>Accessories</span><span class="count" data-count-for="accessories">(0)</span></label>
+              </div>
+            </div>
+
+            <div class="filter-group">
+              <h2>Budget</h2>
+              <label for="max-price" style="font-size:.88rem">Maximum price</label>
+              <input id="max-price" type="range" min="1000" max="40000" step="500" value="40000">
+              <p class="muted" id="max-price-value" style="margin:0;font-size:.85rem">Any price</p>
+            </div>
+
+            <button class="btn btn--ghost btn--sm" type="button" data-reset-filters>Reset filters</button>
+          </aside>
+
+          <div>
+            <div class="shop-toolbar">
+              <p class="results-count" id="results-count">Showing all products</p>
+              <div class="toolbar-right">
+                <label for="sort">Sort by</label>
+                <select id="sort">
+                  <option value="featured">Featured</option>
+                  <option value="price-asc">Price: low to high</option>
+                  <option value="price-desc">Price: high to low</option>
+                  <option value="rating">Best rated</option>
+                  <option value="name">Name A to Z</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="product-grid" id="product-grid"></div>
+
+            <noscript>
+              <p class="muted" style="margin-top:1.5rem">The product list needs JavaScript to filter and sort. Turn it on, or call the shop on +20 3 487 2210 and we will read the list to you.</p>
+            </noscript>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <a class="brand" href="index.html">
+              <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.4 2 5 13.6h5.4L9.4 22 19 10.2h-5.6L13.4 2Z"/></svg></span>
+              <span class="brand-name">Ampera<span>.</span></span>
+            </a>
+            <p>A small electronics shop in Alexandria. Twelve products, chosen one by one, explained in plain language.</p>
+            <p><a href="contact.html">hello@ampera-electronics.com</a><br>+20 3 487 2210</p>
+          </div>
+
+          <div class="footer-col">
+            <h3>Shop</h3>
+            <ul>
+              <li><a href="products.html">All products</a></li>
+              <li><a href="products.html?category=audio">Audio</a></li>
+              <li><a href="products.html?category=computers">Computers</a></li>
+              <li><a href="products.html?category=mobile">Mobile</a></li>
+              <li><a href="products.html?category=accessories">Accessories</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Company</h3>
+            <ul>
+              <li><a href="about.html">About us</a></li>
+              <li><a href="about.html#faq">Questions</a></li>
+              <li><a href="product.html?id=aurora-anc">Featured product</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="cart.html">Your cart</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h3>Visit</h3>
+            <ul>
+              <li>14 El-Horreya Road<br>Raml Station, Alexandria</li>
+              <li>Saturday to Thursday<br>10:00 - 21:00</li>
+              <li>Friday: closed</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="year">2026</span> Ampera Electronics. A student project for the Web Workshop course.</p>
+          <p>Built with HTML, CSS and JavaScript.</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/data.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <script src="js/products.js" defer></script>
+  </body>
+</html>
